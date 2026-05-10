@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta name="description" content="a wesbite to help you find simple and easy recepies with ingredients you already have">
+        <meta name="author" content="Janet Kloser">
+        <title>Fridge to Fork</title>
+        <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">  
+         
+   <!-- Bootstrap v5.3.8 -->
+   <!-- LOAD BOOTSTRAP CSS - DO NOT DELETE -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">     
+   <!-- END LOADING BOOTSTRAP CSS -->
+
+      <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Custom styles -->
+    <link href="style.css" rel="stylesheet">
+
+
+    </head>
+    <body id="page-top">
+        <!-- Navigation-->
+        <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+            <div class="container px-4">
+                <a class="navbar-brand" href="#page-top">Fridge to Fork</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#howItWorks">How it Works</a></li>
+                <li class="nav-item"><a class="nav-link" href="#results">Find Recipes</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            </ul>
+        </div>
+            </div>
+        </nav>
+        <!-- Header-->
+        <header>
+    <div class="container px-4 text-center">
+        <h1 class="fw-bolder">What's in your fridge?</h1>
+        <p class="lead">Tell us what you've got. We'll handle the rest.</p>
+    </div>
+</header>
+       
+        <!-- About section - the ID attribute value here must match the corresponding href in navigation -->
+        <!-- For example - this section with id="about" must match the href="#about" in the navigation -->
+        <!-- How it Works section -->
+<section id="howItWorks">
+    <div class="container px-4">
+        <h2 class="text-center mb-5">How it Works</h2>
+        <div class="row gx-4 justify-content-center text-center">
+            <div class="col-12 col-md-4">
+                <h3>1. Check your fridge</h3>
+                <p>Take stock of what ingredients you already have on hand.</p>
+            </div>
+            <div class="col-12 col-md-4">
+                <h3>2. Type them in</h3>
+                <p>Enter your ingredients separated by commas in the search box.</p>
+            </div>
+            <div class="col-12 col-md-4">
+                <h3>3. Get cooking</h3>
+                <p>We'll suggest simple budget-friendly recipes you can make right now.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Find Recipes section -->
+<section id="results">
+    <div class="container px-4 text-center">
+        <h2 class="mb-4">Find Recipes</h2>
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-8 col-lg-6">
+                <input type="text" id="ingredientInput" class="form-control form-control-lg mb-3" placeholder="eggs, cheese, spinach, bread..." aria-label="Enter your ingredients">
+                <button id="findRecipesBtn" class="btn btn-lg btn-primary w-100">Find Recipes</button>
+            </div>
+        </div>
+        <div id="loadingSpinner" class="text-center mt-4 d-none">
+            <div class="spinner-border" role="status">
+                <span class="visually-hidden">Loading...</span>
+            </div>
+            <p class="mt-2">Finding recipes for you...</p>
+        </div>
+        <div id="errorMessage" class="alert alert-warning mt-4 d-none" role="alert">
+            Something went wrong. Please try again!
+        </div>
+        <div id="recipeResults" class="row gx-4 gy-4 justify-content-center mt-2"></div>
+    </div>
+</section>
+        <!-- About section -->
+<section id="about">
+    <div class="container px-4">
+        <div class="row gx-4 justify-content-center">
+            <div class="col-lg-8 text-center">
+                <h2>About Fridge to Fork</h2>
+                <p class="lead"><strong>Like a lot of college students, I've never been great at meal planning.</strong></p>
+                <p class="lead">I'd go to the grocery store without a real plan, grab whatever looked good, and come home with a fridge full of random ingredients I had no idea what to do with. Then I'd watch it all slowly go bad and end up throwing it out.</p>
+                <p class="lead">Not great.</p>
+                <p class="lead">And it wasn't just the food waste that bothered me. It was the money too. Groceries aren't cheap, and there's something really frustrating about spending money on food just to trash it a week later because you never figured out what to make with it. I'd tell myself I'd be better about it next time, and then next time would come and I'd do the exact same thing.</p>
+                <p class="lead">Part of the problem was that I'd see an ingredient and just... draw a blank. Like sure, I have half a bell pepper, some leftover rice, and a can of black beans. Cool. Now what? Looking up recipes never felt that helpful either because they always called for stuff I didn't have, and I'd end up having to go buy more things anyway.</p>
+
+                <p class="lead"><strong>I knew I wasn't alone in this, so for my final project in SMAD 307, I built one.</strong> </p>
+            </div>
+        </div>
+    </div>
+</section>
+       
+        <!-- Footer-->
+        <footer class="py-5">
+            <div class="container px-4"><p class="m-0 text-center text-white">Copyright &copy; Fridge to Fork</p></div>
+        </footer>
+
+
+
+
+
+        <!-- LOAD BOOTSTRAP JAVASCRIPT - DO NOT DELETE -->
+       <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <!-- END LOADING BOOTSTRAP JAVASCRIPT -->
+        <!-- JAVASCRIPT THAT MAKES THE SCROLLING MAGIC HAPPEN - DO NOT DELETE -->
+        <script src="js/scripts.js"></script>
+        <!-- END LOADING JAVASCRIPT -->
+
+        <!-- Fridge to Fork app logic -->
+        <script src="js/app.js"></script>
+    </body>
+</html>

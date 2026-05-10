@@ -1,0 +1,114 @@
+/* DO NOT DELETE THE body DECLARATION BELOW, BUT YOU MAY EDIT IT */
+
+body {
+    padding-top: 56px; 
+    background-color: #fdf6ec;
+    font-family: 'Lato', sans-serif;
+    color: #2d1f0e;
+}
+
+/* ADD YOUR CUSTOM CSS BELOW */
+
+h1, h2, h3 {
+    font-family: 'playfair display', serif;
+    color: #2d1f0e;
+}
+
+h1{
+    font-size: 3rem;
+    text-align: center;
+    padding: 20px;
+}
+
+h2{
+    text-align: center;
+}
+
+#mainNav{
+    background-color: #c8622a;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+#mainNav .navbar-brand {
+    color: white;
+    font-family: 'Playfair display', serif;
+    font-size: 1.4rem;
+}
+
+#mainNav .nav-link {
+    color: white;
+    font-size: 1.1rem;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+header {
+    background-color: #fdf6ec;
+    padding-top: 60px;
+    padding-bottom: 60px;
+    text-align: center;
+}
+
+section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+
+}
+
+#howItWorks {
+    background-color: #f5ebe0;
+
+}
+
+#results {
+    background-color: #fdf6ec;
+}
+
+#about {
+    background-color: #f5ebe0;
+}
+
+
+/* Button */
+.btn-primary {
+    background-color: #c8622a;
+    border-color: #c8622a;
+}
+
+.btn-primary:hover {
+    background-color: #a34e20;
+    border-color: #a34e20;
+}
+
+/* Recipe cards */
+.card {
+    background-color: #fffaf4;
+    border: 1px solid #e8d5c0;
+}
+
+.card-title {
+    font-family: 'Playfair Display', serif;
+    color: #2d1f0e;
+}
+
+.lead strong {
+  font-weight: 700;
+}
+
+footer {
+    background-color: #c8622a;
+    color: white;
+    text-align: center;
+}
+
+
+/* ai disclosure: used claude to help me come up with colors and font styles that would compliment site well. Helped me in desinging the nav bar to make it look the way i wanted it to.
+also helped me with the button and card css since i havent done that before. 
+
+
+
+
+
+
+
